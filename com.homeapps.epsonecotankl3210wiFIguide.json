@@ -78,7 +78,7 @@
     "ironsource_app_key": "85460dcd",
     "ironsource_banner_placement_name": "DefaultBanner",
     "ironsource_interstitial_placement_name": "DefaultInterstitial",
-    "interstitial_ad_interval_on_drawer_menu": 4,
+    "interstitial_ad_interval_on_drawer_menu": 3,
     "interstitial_ad_interval_on_web_page_link": 3,
     "native_ad_style_drawer_menu": "medium",
     "native_ad_style_exit_dialog": "medium",
