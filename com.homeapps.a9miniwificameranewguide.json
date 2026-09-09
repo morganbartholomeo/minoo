@@ -56,7 +56,7 @@
     "admob_banner_unit_id": "ca-app-pub-0165221522846913/1401577235",
     "admob_interstitial_unit_id": "ca-app-pub-0165221522846913/6837736745",
     "admob_native_unit_id": "ca-app-pub-0165221522846913/5628961816",
-    "admob_app_open_ad_unit_id": "ca-app-pub-3940256099942544/9257xx",
+    "admob_app_open_ad_unit_id": "ca-app-pub-0165221522846913/4183830116",
     "ad_manager_banner_unit_id": "/6499/example/banner",
     "ad_manager_interstitial_unit_id": "/6499/example/interstitial",
     "ad_manager_native_unit_id": "/6499/example/native",
@@ -79,7 +79,7 @@
     "ironsource_banner_placement_name": "DefaultBanner",
     "ironsource_interstitial_placement_name": "DefaultInterstitial",
     "interstitial_ad_interval_on_drawer_menu": 3,
-    "interstitial_ad_interval_on_web_page_link": 2,
+    "interstitial_ad_interval_on_web_page_link": 3,
     "native_ad_style_drawer_menu": "medium",
     "native_ad_style_exit_dialog": "medium",
     "placement": {
