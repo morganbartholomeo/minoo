@@ -42,7 +42,7 @@
   },
   "menus": [
     {
-      "name": "Guide for Redmi Watch 2 Lite",
+      "name": "Guide for Watch 2 Lite",
       "type": "assets",
       "icon": "ic_home.png",
       "url": "index.html",
@@ -50,7 +50,7 @@
     }
   ],
   "ads": {
-    "ad_status": true,
+    "ad_status": false,
     "main_ads": "admob",
     "backup_ads": "none",
     "admob_banner_unit_id": "ca-app-pub-0165221522846913/7455618182",
