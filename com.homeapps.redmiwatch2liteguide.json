@@ -42,7 +42,7 @@
   },
   "menus": [
     {
-      "name": "Redmi Watch 2 Lite App Guide",
+      "name": "Guide for Redmi Watch 2 Lite",
       "type": "assets",
       "icon": "ic_home.png",
       "url": "index.html",
